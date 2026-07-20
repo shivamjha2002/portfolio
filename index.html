@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shivam Kumar Jha — Full Stack Developer &amp; Data Science Enthusiast</title>
+  <meta name="description" content="Portfolio of Shivam Kumar Jha, a Full Stack Developer and Data Science enthusiast specialising in Angular, ASP.NET Core, SQL Server, Python and Machine Learning." />
+  <meta name="keywords" content="Shivam Kumar Jha, Full Stack Developer, Angular Developer, ASP.NET Core, Data Science, Machine Learning, Portfolio, Delhi, Noida" />
+  <meta name="author" content="Shivam Kumar Jha" />
+  <meta name="theme-color" content="#070d22" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Shivam Kumar Jha — Full Stack Developer & Data Science Enthusiast" />
+  <meta property="og:description" content="Full Stack Developer and Data Science enthusiast working across Angular, ASP.NET Core, SQL Server, Python and Machine Learning." />
+  <meta property="og:type" content="website" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+
+  <!-- Google Fonts: Sora (display) / Inter (body) / JetBrains Mono (utility) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- AOS animation library -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+
+  <!-- Site styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- =========================================================
+       PAGE LOADER
+  ========================================================== -->
+  <div id="loader" aria-hidden="true">
+    <div class="loader-mark">
+      <span><span class="loader-bracket">&lt;</span>Shivam.Jha<span class="loader-bracket">/&gt;</span></span>
+      <span class="loader-bar"><span></span></span>
+    </div>
+  </div>
+
+  <!-- Ambient cursor glow (desktop pointer only) -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Scroll progress indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       NAVBAR
+  ========================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container">
+      <a href="#home" class="nav-logo" aria-label="Shivam Kumar Jha — home">
+        <span class="nav-logo-accent">&lt;</span>SJ<span class="nav-logo-accent">/&gt;</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#home" class="is-active">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark and light theme">
+          <i class="fa-solid fa-sun icon-sun"></i>
+          <i class="fa-solid fa-moon icon-moon"></i>
+        </button>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile fullscreen menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home" class="mobile-link">Home</a>
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#skills" class="mobile-link">Skills</a>
+    <a href="#experience" class="mobile-link">Experience</a>
+    <a href="#projects" class="mobile-link">Projects</a>
+    <a href="#certifications" class="mobile-link">Certifications</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+  </div>
+
+  <main>
+
+    <!-- =========================================================
+         HERO
+    ========================================================== -->
+    <section class="hero" id="home">
+      <div class="hero-bg-photo" aria-hidden="true"></div>
+      <div class="hero-bg-circuit" aria-hidden="true"></div>
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+
+      <div class="container">
+        <!-- Left: intro copy -->
+        <div class="hero-content" data-aos="fade-up">
+          <span class="hero-eyebrow"><span class="status-dot"></span> Currently building at Intigate Technologies</span>
+
+          <h1 class="hero-title">
+            <span class="hero-hello">// full-stack-engineer.init()</span>
+            Hi, I'm <span class="text-gradient">Shivam Kumar Jha</span>
+          </h1>
+
+          <p class="hero-typed-line">
+            I build <span id="typed-role"></span><span class="typed-cursor">|</span>
+          </p>
+
+          <p class="hero-desc">
+            A fresher Full Stack Engineer and Data Science enthusiast from Delhi,
+            Uttarakhand, working hands-on with Angular, ASP.NET Core and SQL Server on
+            the engineering side, and Python, Pandas and Machine Learning on the data
+            side. Currently building a live HRMS &amp; Attendance Management System in
+            production at Intigate Technologies.
+          </p>
+
+          <div class="hero-actions">
+            <a href="assets/resume/Shivam_Kumar_Jha_Resume.pdf" class="btn btn-primary" download data-magnetic>
+              <i class="fa-solid fa-arrow-down-to-line"></i> Download Resume
+            </a>
+            <a href="#contact" class="btn btn-outline" data-magnetic>
+              <i class="fa-regular fa-paper-plane"></i> Hire Me
+            </a>
+            <a href="#contact" class="btn btn-ghost">
+              <i class="fa-regular fa-envelope"></i> or say hello →
+            </a>
+          </div>
+
+          <ul class="hero-meta">
+            <li><i class="fa-solid fa-location-dot"></i> Delhi, India</li>
+            <li><i class="fa-solid fa-graduation-cap"></i> MCA · Data Science</li>
+            <li><i class="fa-solid fa-briefcase"></i> Full Stack Engineer · Fresher</li>
+          </ul>
+        </div>
+
+        <!-- Right: signature "connection dashboard" panel -->
+        <div class="hero-panel glass-panel" data-aos="fade-left" data-aos-delay="150">
+          <div class="hero-panel-head">
+            <span>stack_graph.live</span>
+            <span class="dots"><span></span><span></span><span></span></span>
+          </div>
+
+          <div class="hero-graph">
+            <canvas id="graph-canvas" role="img" aria-label="Animated diagram of connected technologies: Angular, ASP.NET Core, SQL Server, Python and Machine Learning"></canvas>
+          </div>
+
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <div class="hero-stat-num" data-count="1">0</div>
+              <div class="hero-stat-label">Live Project</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-num" data-count="50">0</div>
+              <div class="hero-stat-label">MS Badges</div>
+            </div>
+            <div class="hero-stat">
+              <div class="hero-stat-num" data-count="4">0</div>
+              <div class="hero-stat-label">Volunteering</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-cue" aria-hidden="true">
+        <span>Scroll</span>
+        <span class="scroll-cue-line"></span>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ABOUT
+    ========================================================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <span class="eyebrow">// about</span>
+          <h2 class="section-title">The person behind the <span class="text-gradient">code</span></h2>
+          <p class="section-desc">A quick introduction — who I am, what I build, and how I think.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-photo-wrap" data-aos="fade-right">
+            <div class="about-orbit" aria-hidden="true"><i class="fa-solid fa-database"></i></div>
+            <div class="about-photo-card">
+              <img class="about-photo-frame" src="assets/images/profile.jpg" alt="Shivam Kumar Jha — Full Stack Engineer" loading="lazy" />
+              <div class="about-photo-tag">
+                <span class="status-dot"></span> Shivam Kumar Jha · Open to work
+              </div>
+            </div>
+
+            <div class="about-bio-card glass-panel">
+              <p class="about-bio-greet">Hi, I'm Shivam Kumar Jha</p>
+              <p class="about-bio-text">
+                I am an MCA graduate with a specialisation in Data Science and currently
+                working as a Full Stack Developer Intern. My academic journey provided me
+                with a strong foundation in Data Science, Artificial Intelligence, Machine
+                Learning, Python, Data Visualization, Cloud Computing, AWS, IoT, Data
+                Engineering, SQL and NoSQL technologies.
+              </p>
+              <p class="about-bio-text">
+                Currently, I am gaining practical industry experience by working on
+                real-world software development projects using C#, .NET, Web APIs and SQL
+                Server. This hands-on exposure is helping me understand professional
+                development workflows, project management practices, team collaboration
+                and the challenges involved in building scalable business applications.
+              </p>
+              <div class="about-bio-interests">
+                <span class="about-bio-interests-label">Areas of interest</span>
+                <ul>
+                  <li><i class="fa-solid fa-check"></i> Full Stack Development using C# and .NET</li>
+                  <li><i class="fa-solid fa-check"></i> RESTful API Development and Backend Engineering</li>
+                  <li><i class="fa-solid fa-check"></i> Database Design and Management with SQL Server</li>
+                  <li><i class="fa-solid fa-check"></i> Software Engineering and Application Architecture</li>
+                  <li><i class="fa-solid fa-check"></i> Data Science and Data-Driven Problem Solving</li>
+                  <li><i class="fa-solid fa-check"></i> Cloud Technologies and Emerging Technologies</li>
+                </ul>
+              </div>
+              <p class="about-bio-text">
+                I believe that learning never stops. Every project, challenge and
+                responsibility is an opportunity to grow professionally and personally.
+                Working in a real-world industry environment has allowed me to continuously
+                learn new technologies, improve my problem-solving skills, and contribute
+                to meaningful software solutions.
+              </p>
+              <p class="about-bio-text">
+                My goal is to become a highly skilled Software Engineer and Technology
+                Professional who can create impactful solutions, adapt to changing
+                technologies, and contribute positively to organisations and society.
+                University life has ended, and a new professional journey has begun — I am
+                excited to learn, contribute, take on new challenges, and grow through
+                real-world experience in the technology industry.
+              </p>
+            </div>
+          </div>
+
+          <div class="about-body" data-aos="fade-left">
+            <p class="about-lede">
+              I'm a fresher Full Stack Engineer and MCA Data Science student, currently
+              working on a real, live industry project from day one.
+            </p>
+            <p class="about-text">
+              My work sits at the intersection of building reliable software and making sense
+              of data. On the engineering side, I develop with Angular on the front end and
+              ASP.NET Core with SQL Server on the back end — designing REST APIs, writing clean,
+              scalable code and shipping responsive interfaces. On the data side, I explore
+              Python, Pandas, NumPy and Machine Learning to turn raw numbers into decisions.
+              Alongside my coursework I hold an AWS Academy Data Engineering badge and over
+              50 Microsoft Learn badges, and I stay active in student volunteering and social
+              service outside of code. I care about clean code, thoughtful problem solving
+              and collaborating well with a team, and I pick up new tools quickly when a
+              project calls for it.
+            </p>
+
+            <div class="about-highlights">
+              <div class="about-highlight"><i class="fa-solid fa-code"></i> Full Stack Dev</div>
+              <div class="about-highlight"><i class="fa-solid fa-chart-line"></i> Data Science</div>
+              <div class="about-highlight"><i class="fa-solid fa-brain"></i> Machine Learning</div>
+              <div class="about-highlight"><i class="fa-solid fa-plug"></i> REST APIs</div>
+              <div class="about-highlight"><i class="fa-solid fa-database"></i> SQL Server</div>
+              <div class="about-highlight"><i class="fa-solid fa-people-group"></i> Team Player</div>
+            </div>
+
+            <ul class="about-info-list">
+              <li><strong>Master's</strong> MCA (Data Science), Dev Sanskriti Vishwavidyalaya, Haridwar</li>
+              <li><strong>Bachelor's</strong> BCA, Lalit Narayan Mithila University, Darbhanga</li>
+              <li><strong>Role</strong> Full Stack Engineer, Intigate Technologies Pvt. Ltd.</li>
+              <li><strong>Location</strong> Delhi, India</li>
+              <li><strong>LinkedIn</strong> <a href="https://www.linkedin.com/in/shivam-jha-b4b3982b1/" target="_blank" rel="noopener">linkedin.com/in/shivam-jha-b4b3982b1</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SKILLS
+    ========================================================== -->
+    <section class="section" id="skills">
+      <div class="skills-bg-neural" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <span class="eyebrow">// skills</span>
+          <h2 class="section-title">Tools I reach for <span class="text-gradient">daily</span></h2>
+          <p class="section-desc">A blend of full-stack engineering and data science tooling, rated by hands-on comfort.</p>
+        </div>
+
+        <!-- Core skills as circular meters -->
+        <div class="skills-core">
+          <div class="skill-ring" data-aos="zoom-in" data-aos-delay="0">
+            <div class="skill-ring-svg">
+              <svg viewBox="0 0 110 110"><circle class="ring-track" cx="55" cy="55" r="48"/><circle class="ring-fill" cx="55" cy="55" r="48" data-percent="88"/></svg>
+              <span class="ring-value">88%</span>
+            </div>
+            <span class="skill-ring-name">Angular</span>
+            <span class="skill-ring-tag">Frontend</span>
+          </div>
+          <div class="skill-ring" data-aos="zoom-in" data-aos-delay="100">
+            <div class="skill-ring-svg">
+              <svg viewBox="0 0 110 110"><circle class="ring-track" cx="55" cy="55" r="48"/><circle class="ring-fill" cx="55" cy="55" r="48" data-percent="85"/></svg>
+              <span class="ring-value">85%</span>
+            </div>
+            <span class="skill-ring-name">ASP.NET Core</span>
+            <span class="skill-ring-tag">Backend</span>
+          </div>
+          <div class="skill-ring" data-aos="zoom-in" data-aos-delay="200">
+            <div class="skill-ring-svg">
+              <svg viewBox="0 0 110 110"><circle class="ring-track" cx="55" cy="55" r="48"/><circle class="ring-fill" cx="55" cy="55" r="48" data-percent="82"/></svg>
+              <span class="ring-value">82%</span>
+            </div>
+            <span class="skill-ring-name">SQL Server</span>
+            <span class="skill-ring-tag">Database</span>
+          </div>
+          <div class="skill-ring" data-aos="zoom-in" data-aos-delay="300">
+            <div class="skill-ring-svg">
+              <svg viewBox="0 0 110 110"><circle class="ring-track" cx="55" cy="55" r="48"/><circle class="ring-fill" cx="55" cy="55" r="48" data-percent="75"/></svg>
+              <span class="ring-value">75%</span>
+            </div>
+            <span class="skill-ring-name">Python / ML</span>
+            <span class="skill-ring-tag">Data Science</span>
+          </div>
+        </div>
+
+        <!-- Full skill set grouped by category -->
+        <div class="skills-categories">
+          <div class="skill-category" data-aos="fade-up" data-aos-delay="0">
+            <div class="skill-category-head"><i class="fa-solid fa-display"></i><h3>Frontend</h3></div>
+            <div class="skill-item-list">
+              <div class="skill-item">HTML5 <span class="skill-dots"><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span></span></div>
+              <div class="skill-item">CSS3 / SCSS <span class="skill-dots"><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span></span></span></div>
+              <div class="skill-item">JavaScript <span class="skill-dots"><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span></span></span></div>
+              <div class="skill-item">TypeScript <span class="skill-dots"><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span></span><span></span></span></div>
+              <div class="skill-item">Angular <span class="skill-dots"><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span></span></span></div>
+              <div class="skill-item">Bootstrap <span class="skill-dots"><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span></span></span></div>
+            </div>
+          </div>
+
+          <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
+            <div class="skill-category-head"><i class="fa-solid fa-server"></i><h3>Backend</h3></div>
+            <div class="skill-item-list">
+              <div class="skill-item">ASP.NET Core <span class="skill-dots"><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span></span></span></div>
+              <div class="skill-item">C# <span class="skill-dots"><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span></span></span></div>
+              <div class="skill-item">REST API Design <span class="skill-dots"><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span></span></span></div>
+              <div class="skill-item">Authentication <span class="skill-dots"><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span></span><span></span></span></div>
+              <div class="skill-item">SQL Server <span class="skill-dots"><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span></span></span></div>
+            </div>
+          </div>
+
+          <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
+            <div class="skill-category-head"><i class="fa-solid fa-chart-simple"></i><h3>Data Science</h3></div>
+            <div class="skill-item-list">
+              <div class="skill-item">Python <span class="skill-dots"><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span></span></span></div>
+              <div class="skill-item">NumPy / Pandas <span class="skill-dots"><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span></span><span></span></span></div>
+              <div class="skill-item">Matplotlib <span class="skill-dots"><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span></span><span></span></span></div>
+              <div class="skill-item">Machine Learning <span class="skill-dots"><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span></span><span></span></span></div>
+              <div class="skill-item">EDA &amp; Statistics <span class="skill-dots"><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span></span><span></span></span></div>
+            </div>
+          </div>
+
+          <div class="skill-category" data-aos="fade-up" data-aos-delay="300">
+            <div class="skill-category-head"><i class="fa-solid fa-toolbox"></i><h3>Tools</h3></div>
+            <div class="skill-item-list">
+              <div class="skill-item">Git &amp; GitHub <span class="skill-dots"><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span></span></span></div>
+              <div class="skill-item">VS Code <span class="skill-dots"><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span></span></div>
+              <div class="skill-item">Visual Studio <span class="skill-dots"><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span></span></span></div>
+              <div class="skill-item">Postman <span class="skill-dots"><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span></span></span></div>
+              <div class="skill-item">SSMS <span class="skill-dots"><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span></span></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         EXPERIENCE
+    ========================================================== -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <span class="eyebrow">// experience</span>
+          <h2 class="section-title">Where I've been <span class="text-gradient">building</span></h2>
+          <p class="section-desc">A log of the roles and projects that have shaped how I work.</p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item" data-aos="fade-up">
+            <div class="timeline-node"><i class="fa-solid fa-code-branch"></i></div>
+            <div class="timeline-card">
+              <div class="timeline-card-head">
+                <img src="assets/images/logos/intigate.png" alt="Intigate Technologies logo" class="timeline-logo" loading="lazy">
+                <div>
+                  <span class="timeline-date">Jun 2026 — Present · Live</span>
+                  <h3 class="timeline-role">Full Stack Engineer</h3>
+                  <p class="timeline-org">Intigate Technologies · Noida, Sector 63, Uttar Pradesh · On-site</p>
+                </div>
+              </div>
+              <p class="about-text" style="margin-bottom: 1rem;">
+                Working as a fresher on a real-time industry project — an HRMS &amp;
+                Attendance Management System — currently live and under active
+                development. Contributing to employee data management, API integration
+                and CRUD operations from day one.
+              </p>
+              <ul class="timeline-list">
+                <li><i class="fa-solid fa-check"></i> Built UI modules in Angular</li>
+                <li><i class="fa-solid fa-check"></i> Developed ASP.NET Core APIs</li>
+                <li><i class="fa-solid fa-check"></i> Designed SQL Server schemas &amp; stored procedures</li>
+                <li><i class="fa-solid fa-check"></i> Implemented CRUD &amp; API integrations</li>
+                <li><i class="fa-solid fa-check"></i> Built responsive, accessible UI</li>
+                <li><i class="fa-solid fa-check"></i> Handled authentication flows</li>
+                <li><i class="fa-solid fa-check"></i> Optimised database queries</li>
+                <li><i class="fa-solid fa-check"></i> Managed employee &amp; shift modules</li>
+                <li><i class="fa-solid fa-check"></i> Fixed bugs &amp; improved UI polish</li>
+              </ul>
+              <div class="timeline-tags">
+                <span class="tag">ASP.NET</span>
+                <span class="tag">C#</span>
+                <span class="tag">Angular</span>
+                <span class="tag">SQL Server</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-aos="fade-up">
+            <div class="timeline-node"><i class="fa-solid fa-briefcase"></i></div>
+            <div class="timeline-card">
+              <div class="timeline-card-head">
+                <img src="assets/images/logos/findr-insider.png" alt="Findr Insider logo" class="timeline-logo" loading="lazy">
+                <div>
+                  <span class="timeline-date">Dec 2024 — Present · Part-time</span>
+                  <h3 class="timeline-role">Project Development Manager</h3>
+                  <p class="timeline-org">Findr Insider · India · Hybrid</p>
+                </div>
+              </div>
+              <div class="timeline-tags">
+                <span class="tag">Business Process</span>
+                <span class="tag">IT Strategy</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-aos="fade-up">
+            <div class="timeline-node"><i class="fa-solid fa-briefcase"></i></div>
+            <div class="timeline-card">
+              <div class="timeline-card-head">
+                <img src="assets/images/logos/psyche-network.png" alt="PsycheNetwork logo" class="timeline-logo" loading="lazy">
+                <div>
+                  <span class="timeline-date">Oct 2025 — Present · Part-time</span>
+                  <h3 class="timeline-role">IT Manager</h3>
+                  <p class="timeline-org">PsycheNetwork · India · Remote</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-aos="fade-up">
+            <div class="timeline-node"><i class="fa-solid fa-gem"></i></div>
+            <div class="timeline-card">
+              <div class="timeline-card-head">
+                <div>
+                  <span class="timeline-date">Jul 2021 — Present · 5 yrs</span>
+                  <h3 class="timeline-role">Tech &amp; Digital Operations Support</h3>
+                  <p class="timeline-org">Swati Jwellers · Madhubani, Bihar · On-site</p>
+                </div>
+              </div>
+              <p class="about-text" style="margin:0;">
+                Contributed to improving digital operations and shop workflow — managing
+                product catalogues, updating jewellery inventory and supporting pricing
+                and customer handling.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-aos="fade-up">
+            <div class="timeline-node"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="timeline-card">
+              <div class="timeline-card-head">
+                <img src="assets/images/logos/dsvv.png" alt="Dev Sanskriti Vishwavidyalaya logo" class="timeline-logo" loading="lazy">
+                <div>
+                  <span class="timeline-date">Aug 2024 — Jul 2026</span>
+                  <h3 class="timeline-role">Master of Computer Applications — Data Science</h3>
+                  <p class="timeline-org">Dev Sanskriti Vishwavidyalaya (DSVV), Haridwar</p>
+                </div>
+              </div>
+              <p class="about-text" style="margin:0;">
+                Specialising in Data Science, building on statistics, machine learning and
+                data analysis alongside hands-on software development work. Active in
+                college societies, sports and volunteer roles.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-aos="fade-up">
+            <div class="timeline-node"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="timeline-card">
+              <div class="timeline-card-head">
+                <img src="assets/images/logos/lnmu.png" alt="Lalit Narayan Mithila University logo" class="timeline-logo" loading="lazy">
+                <div>
+                  <span class="timeline-date">Jun 2022 — Jul 2024 · Grade A</span>
+                  <h3 class="timeline-role">Bachelor of Computer Applications</h3>
+                  <p class="timeline-org">Lalit Narayan Mithila University, Darbhanga</p>
+                </div>
+              </div>
+              <p class="about-text" style="margin:0;">
+                Built my foundation in programming and computer applications while staying
+                active in kabaddi and badminton on the side.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-aos="fade-up">
+            <div class="timeline-node"><i class="fa-solid fa-hand-holding-heart"></i></div>
+            <div class="timeline-card">
+              <span class="timeline-date">Volunteering &amp; Social Activity</span>
+              <h3 class="timeline-role">Balancing code with community</h3>
+              <ul class="volunteer-list">
+                <li>
+                  <img src="assets/images/logos/dsvv.png" alt="DSVV logo" class="timeline-logo timeline-logo-sm" loading="lazy">
+                  <div><strong>Student Volunteer</strong> · DSVV, Haridwar <span>Sep 2024 — Present</span></div>
+                </li>
+                <li>
+                  <img src="assets/images/logos/awgp.png" alt="AWGP logo" class="timeline-logo timeline-logo-sm" loading="lazy">
+                  <div><strong>Volunteer</strong> · AWGP — All World Gayatri Pariwar <span>Jul 2024 — Present</span></div>
+                </li>
+                <li>
+                  <img src="assets/images/logos/nss.png" alt="NSS logo" class="timeline-logo timeline-logo-sm" loading="lazy">
+                  <div><strong>Volunteer</strong> · NSS, UPES <span>Sep 2024 — Present</span></div>
+                </li>
+                <li>
+                  <i class="fa-solid fa-people-group timeline-logo timeline-logo-sm timeline-logo-icon"></i>
+                  <div><strong>Volunteer</strong> · Pranti Yuva Prokosht <span>Mar 2019 — Present</span></div>
+                </li>
+                <li>
+                  <img src="assets/images/logos/diya.png" alt="DIYA Delhi logo" class="timeline-logo timeline-logo-sm" loading="lazy">
+                  <div><strong>Volunteer</strong> · DIYA Delhi (Divine India Youth Association) <span>Apr 2026 — Present</span></div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PROJECTS
+    ========================================================== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <span class="eyebrow">// projects</span>
+          <h2 class="section-title">Things I've <span class="text-gradient">shipped</span></h2>
+          <p class="section-desc">A live production system and this very portfolio.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 — real, currently live work project -->
+          <article class="project-card" data-aos="fade-up">
+            <div class="project-media-grid" data-lightbox-group="hrms">
+              <span class="project-index">Live</span>
+              <img src="assets/images/project-hrms.jpg" data-full="assets/images/project-hrms.jpg" alt="Assign Shift screen from the HRMS &amp; Attendance Management System, showing employee, department and shift configuration" loading="lazy" />
+              <img src="assets/images/project-hrms-2.jpg" data-full="assets/images/project-hrms-2.jpg" alt="HRMS shift assignment screen — company-level shift configuration view" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">HRMS &amp; Attendance Management System</h3>
+              <p class="project-desc">
+                A real-time industry system currently in production at Intigate Technologies,
+                covering employee data management, shift assignment, attendance and
+                department / division mapping across multiple companies.
+              </p>
+              <div class="project-tags">
+                <span class="tag">ASP.NET</span>
+                <span class="tag">C#</span>
+                <span class="tag">Angular</span>
+                <span class="tag">SQL Server</span>
+              </div>
+              <div class="project-features">
+                <span>Employee Mgmt</span>
+                <span>Shift Assignment</span>
+                <span>Attendance</span>
+                <span>Department</span>
+                <span>Division</span>
+                <span>Search &amp; Filter</span>
+                <span>Reports</span>
+                <span>Auth</span>
+                <span>Responsive UI</span>
+              </div>
+              <div class="project-links">
+                <span class="project-link" style="cursor:default;"><i class="fa-solid fa-circle-check" style="color:var(--accent-teal);"></i> Currently in production</span>
+                <a href="https://www.linkedin.com/in/shivam-jha-b4b3982b1/overlay/Project/1019782318/image-list/" class="project-link" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i> Full gallery on LinkedIn</a>
+              </div>
+            </div>
+          </article>
+
+
+          <!-- Project 2 — academic / data-focused project -->
+          <article class="project-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="project-media-grid" data-lightbox-group="swaggold">
+              <span class="project-index">02</span>
+              <img src="assets/images/project-swaggold.jpg" data-full="assets/images/project-swaggold.jpg" alt="Swag Gold jewellery e-commerce product catalogue page" loading="lazy" />
+              <img src="assets/images/project-swaggold-2.jpg" data-full="assets/images/project-swaggold-2.jpg" alt="Swag Gold homepage and gold price predictor tool" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Swag Gold — Intelligent Jewellery E-Commerce Platform</h3>
+              <p class="project-desc">
+                An e-commerce concept platform for an online jewellery store, featuring a
+                full product catalogue and a data-driven Gold Price Predictor tool that
+                estimates jewellery pricing from weight, purity and market rate.
+              </p>
+              <div class="project-tags">
+                <span class="tag">Data Analysis</span>
+                <span class="tag">E-Commerce</span>
+                <span class="tag">Price Prediction</span>
+                <span class="tag">SQL</span>
+              </div>
+              <div class="project-features">
+                <span>Product Catalogue</span>
+                <span>Gold Price Predictor</span>
+                <span>Smart Recommendations</span>
+                <span>Checkout Flow</span>
+              </div>
+              <div class="project-links">
+                <a href="https://www.linkedin.com/in/shivam-jha-b4b3982b1/overlay/Project/175355659/image-list/" class="project-link" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i> Full gallery on LinkedIn</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card" data-aos="fade-up" data-aos-delay="150">
+            <div class="project-visual">
+              <span class="project-index">03</span>
+              <svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                  <linearGradient id="proj2grad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#131a28"/>
+                    <stop offset="100%" stop-color="#1a2333"/>
+                  </linearGradient>
+                </defs>
+                <rect width="480" height="300" fill="url(#proj2grad)"/>
+                <g opacity="0.9">
+                  <circle cx="240" cy="150" r="70" fill="none" stroke="#4fe8c7" stroke-width="1.5" opacity="0.5"/>
+                  <circle cx="240" cy="150" r="46" fill="none" stroke="#8b7cf6" stroke-width="1.5" opacity="0.6"/>
+                  <circle cx="240" cy="150" r="8" fill="#ffa35c"/>
+                  <circle cx="120" cy="90" r="6" fill="#4fe8c7"/>
+                  <circle cx="360" cy="90" r="6" fill="#4fe8c7"/>
+                  <circle cx="120" cy="210" r="6" fill="#8b7cf6"/>
+                  <circle cx="360" cy="210" r="6" fill="#8b7cf6"/>
+                  <line x1="240" y1="150" x2="120" y2="90" stroke="rgba(255,255,255,0.25)"/>
+                  <line x1="240" y1="150" x2="360" y2="90" stroke="rgba(255,255,255,0.25)"/>
+                  <line x1="240" y1="150" x2="120" y2="210" stroke="rgba(255,255,255,0.25)"/>
+                  <line x1="240" y1="150" x2="360" y2="210" stroke="rgba(255,255,255,0.25)"/>
+                </g>
+              </svg>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Personal Portfolio Website</h3>
+              <p class="project-desc">
+                This site — a hand-built, fully responsive portfolio with glassmorphism UI,
+                a live theme switch, and a working contact form.
+              </p>
+              <div class="project-tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">SCSS</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">EmailJS</span>
+              </div>
+              <div class="project-features">
+                <span>AOS Animations</span>
+                <span>Typed.js</span>
+                <span>Dark / Light Mode</span>
+                <span>Responsive Design</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/shivamjha2002" class="project-link" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Source</a>
+                <a href="#home" class="project-link"><i class="fa-solid fa-arrow-up-right-from-square"></i> You're on it</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div style="margin-top: 3rem;" data-aos="fade-up">
+          <h3 style="font-family:'Sora',sans-serif; font-size:1.1rem; margin-bottom:1.25rem; color:var(--text-muted);">
+            Academic Reports &amp; Coursework
+          </h3>
+          <div class="certs-grid">
+            <a href="https://www.linkedin.com/in/shivam-jha-b4b3982b1/" target="_blank" rel="noopener" class="cert-card">
+              <div class="cert-icon"><i class="fa-solid fa-chart-column"></i></div>
+              <div>
+                <h3 class="cert-name">Data Visualization</h3>
+                <span class="cert-issuer">Academic Report · 17 pages</span>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/shivam-jha-b4b3982b1/" target="_blank" rel="noopener" class="cert-card">
+              <div class="cert-icon"><i class="fa-solid fa-network-wired"></i></div>
+              <div>
+                <h3 class="cert-name">Replication and Sharding</h3>
+                <span class="cert-issuer">Academic Report · 11 pages</span>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/shivam-jha-b4b3982b1/" target="_blank" rel="noopener" class="cert-card">
+              <div class="cert-icon"><i class="fa-solid fa-database"></i></div>
+              <div>
+                <h3 class="cert-name">Introduction to NoSQL &amp; Its Four Types</h3>
+                <span class="cert-issuer">Academic Report · 17 pages</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CERTIFICATIONS
+    ========================================================== -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <span class="eyebrow">// certifications</span>
+          <h2 class="section-title">Continuous <span class="text-gradient">learning</span></h2>
+          <p class="section-desc">Courses and credentials that back up the skills above.</p>
+        </div>
+
+        <div class="certs-grid">
+          <div class="cert-card" data-aos="fade-up" data-aos-delay="0">
+            <div class="cert-icon"><i class="fa-brands fa-aws"></i></div>
+            <div>
+              <h3 class="cert-name">AWS Academy Data Engineering</h3>
+              <span class="cert-issuer">Amazon Web Services</span>
+            </div>
+          </div>
+
+          <a href="assets/images/certs/cert-ibm-genai.jpg" target="_blank" rel="noopener" class="cert-card" data-aos="fade-up" data-aos-delay="25">
+            <img src="assets/images/logos/ibm.png" alt="IBM logo" class="cert-icon cert-icon-logo" loading="lazy">
+            <div>
+              <h3 class="cert-name">Use Generative AI for Software Development</h3>
+              <span class="cert-issuer">IBM SkillsBuild · Student Ambassador Program · View certificate</span>
+            </div>
+          </a>
+
+          <a href="assets/images/certs/cert-data-science.jpg" target="_blank" rel="noopener" class="cert-card" data-aos="fade-up" data-aos-delay="50">
+            <div class="cert-icon"><i class="fa-solid fa-chart-line"></i></div>
+            <div>
+              <h3 class="cert-name">The Ultimate Job Ready Data Science Course</h3>
+              <span class="cert-issuer">Code with Harry · View certificate</span>
+            </div>
+          </a>
+
+          <a href="assets/images/certs/cert-github-copilot-intro.jpg" target="_blank" rel="noopener" class="cert-card" data-aos="fade-up" data-aos-delay="100">
+            <img src="assets/images/logos/microsoft.png" alt="Microsoft logo" class="cert-icon cert-icon-logo" loading="lazy">
+            <div>
+              <h3 class="cert-name">Introduction to GitHub Copilot</h3>
+              <span class="cert-issuer">Microsoft · View certificate</span>
+            </div>
+          </a>
+
+          <div class="cert-card" data-aos="fade-up" data-aos-delay="150">
+            <img src="assets/images/logos/microsoft.png" alt="Microsoft logo" class="cert-icon cert-icon-logo" loading="lazy">
+            <div>
+              <h3 class="cert-name">Building Applications with GitHub Copilot Agent Mode</h3>
+              <span class="cert-issuer">Microsoft · Issued Jul 2026</span>
+            </div>
+          </div>
+
+          <a href="assets/images/certs/cert-prompt-engineering.jpg" target="_blank" rel="noopener" class="cert-card" data-aos="fade-up" data-aos-delay="200">
+            <img src="assets/images/logos/microsoft.png" alt="Microsoft logo" class="cert-icon cert-icon-logo" loading="lazy">
+            <div>
+              <h3 class="cert-name">Introduction to Prompt Engineering with GitHub Copilot</h3>
+              <span class="cert-issuer">Microsoft · View certificate</span>
+            </div>
+          </a>
+
+          <div class="cert-card" data-aos="fade-up" data-aos-delay="250">
+            <div class="cert-icon"><i class="fa-brands fa-github"></i></div>
+            <div>
+              <h3 class="cert-name">GitHub Foundations</h3>
+              <span class="cert-issuer">GitHub</span>
+            </div>
+          </div>
+
+          <div class="cert-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="cert-icon"><i class="fa-brands fa-microsoft"></i></div>
+            <div>
+              <h3 class="cert-name">Microsoft Learn — 50+ Badges Earned</h3>
+              <span class="cert-issuer">Microsoft</span>
+            </div>
+          </div>
+
+          <div class="cert-card" data-aos="fade-up" data-aos-delay="400">
+            <div class="cert-icon"><i class="fa-solid fa-robot"></i></div>
+            <div>
+              <h3 class="cert-name">Introduction to Microsoft Copilot</h3>
+              <span class="cert-issuer">Microsoft</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="about-text" style="text-align:center; margin-inline:auto; margin-top: 2rem;" data-aos="fade-up">
+          New certifications and Microsoft badges are added regularly as I keep learning —
+          this list will keep growing.
+        </p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ACHIEVEMENTS — animated counters
+    ========================================================== -->
+    <section class="section achievements">
+      <div class="container">
+        <div class="achievements-grid">
+          <div class="achievement" data-aos="fade-up">
+            <i class="fa-solid fa-diagram-project achievement-icon"></i>
+            <div class="achievement-num"><span data-count="3">0</span></div>
+            <div class="achievement-label">Projects Built</div>
+          </div>
+          <div class="achievement" data-aos="fade-up" data-aos-delay="100">
+            <i class="fa-brands fa-microsoft achievement-icon"></i>
+            <div class="achievement-num"><span data-count="50">0</span><span class="plus">+</span></div>
+            <div class="achievement-label">Microsoft Badges</div>
+          </div>
+          <div class="achievement" data-aos="fade-up" data-aos-delay="200">
+            <i class="fa-solid fa-hand-holding-heart achievement-icon"></i>
+            <div class="achievement-num"><span data-count="4">0</span></div>
+            <div class="achievement-label">Volunteer Roles</div>
+          </div>
+          <div class="achievement" data-aos="fade-up" data-aos-delay="300">
+            <i class="fa-solid fa-layer-group achievement-icon"></i>
+            <div class="achievement-num"><span data-count="15">0</span><span class="plus">+</span></div>
+            <div class="achievement-label">Technologies</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTACT
+    ========================================================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <span class="eyebrow">// contact</span>
+          <h2 class="section-title">Let's build something <span class="text-gradient">together</span></h2>
+          <p class="section-desc">Have a role, a project, or just a question? My inbox is open.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info" data-aos="fade-right">
+            <a href="mailto:shivamjhamay2002@gmail.com" class="contact-item">
+              <i class="fa-regular fa-envelope"></i>
+              <span>
+                <span class="contact-item-label">Email</span><br>
+                <span class="contact-item-value">shivamjhamay2002@gmail.com</span>
+              </span>
+            </a>
+            <a href="tel:+916209810892" class="contact-item">
+              <i class="fa-solid fa-phone"></i>
+              <span>
+                <span class="contact-item-label">Phone</span><br>
+                <span class="contact-item-value">+91 62098 10892</span>
+              </span>
+            </a>
+            <div class="contact-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <span>
+                <span class="contact-item-label">Location</span><br>
+                <span class="contact-item-value">Delhi, India</span>
+              </span>
+            </div>
+
+            <div class="contact-map">
+              <iframe
+                src="https://www.google.com/maps?q=Delhi,India&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Map showing Delhi, India"></iframe>
+            </div>
+
+            <div class="contact-socials">
+              <a href="https://www.linkedin.com/in/shivam-jha-b4b3982b1/" class="social-icon" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="https://github.com/shivamjha2002" class="social-icon" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="mailto:shivamjhamay2002@gmail.com" class="social-icon" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+              <a href="tel:+916209810892" class="social-icon" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+            </div>
+          </div>
+
+          <form class="contact-form glass-panel" id="contactForm" data-aos="fade-left" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="fieldName">Name</label>
+                <input type="text" id="fieldName" name="from_name" placeholder="Your full name" required>
+                <span class="field-error" data-error-for="fieldName"></span>
+              </div>
+              <div class="form-field">
+                <label for="fieldEmail">Email</label>
+                <input type="email" id="fieldEmail" name="from_email" placeholder="you@example.com" required>
+                <span class="field-error" data-error-for="fieldEmail"></span>
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="fieldSubject">Subject</label>
+              <input type="text" id="fieldSubject" name="subject" placeholder="What's this about?" required>
+              <span class="field-error" data-error-for="fieldSubject"></span>
+            </div>
+            <div class="form-field">
+              <label for="fieldMessage">Message</label>
+              <textarea id="fieldMessage" name="message" placeholder="Tell me a little about the project or role..." required></textarea>
+              <span class="field-error" data-error-for="fieldMessage"></span>
+            </div>
+
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+
+            <button type="submit" class="btn btn-primary form-submit" data-magnetic>
+              <i class="fa-regular fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <span class="footer-note">© <span id="footerYear"></span> Shivam Kumar Jha. Built with HTML5, SCSS &amp; vanilla JavaScript.</span>
+      <div class="footer-socials">
+        <a href="https://www.linkedin.com/in/shivam-jha-b4b3982b1/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://github.com/shivamjha2002" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="mailto:shivamjhamay2002@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Image lightbox for dynamic project galleries -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close image viewer"><i class="fa-solid fa-xmark"></i></button>
+    <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button>
+    <img class="lightbox-img" id="lightboxImg" src="" alt="Project screenshot" />
+    <button class="lightbox-next" id="lightboxNext" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button>
+    <span class="lightbox-counter" id="lightboxCounter"></span>
+  </div>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- =========================================================
+       SCRIPTS
+  ========================================================== -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.umd.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

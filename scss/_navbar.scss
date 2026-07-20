@@ -1,0 +1,179 @@
+// ==========================================================================
+// NAVBAR
+// ==========================================================================
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: $z-navbar;
+  padding-block: $space-5;
+  transition: padding $dur-base $ease-out, background $dur-base $ease-out, border-color $dur-base $ease-out;
+  border-bottom: 1px solid transparent;
+
+  &.is-scrolled {
+    padding-block: $space-3;
+    background: var(--glass-bg);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $space-4;
+  }
+}
+
+.nav-logo {
+  font-family: $font-mono;
+  font-size: $fs-md;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--text);
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+
+  .nav-logo-accent { color: var(--accent-teal); }
+}
+
+.nav-links {
+  display: none;
+  align-items: center;
+  gap: $space-6;
+  font-size: $fs-sm;
+  font-weight: 500;
+
+  @include respond(lg) {
+    display: flex;
+  }
+
+  a {
+    position: relative;
+    color: var(--text-muted);
+    padding-block: $space-1;
+    transition: color $dur-fast $ease-out;
+
+    &::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -2px;
+      width: 0;
+      height: 1px;
+      background: var(--accent-teal);
+      transition: width $dur-fast $ease-out;
+    }
+
+    &:hover,
+    &.is-active {
+      color: var(--text);
+    }
+    &:hover::after,
+    &.is-active::after {
+      width: 100%;
+    }
+  }
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: $space-3;
+}
+
+.theme-toggle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--border-strong);
+  display: grid;
+  place-items: center;
+  color: var(--text);
+  transition: border-color $dur-fast $ease-out, color $dur-fast $ease-out, transform $dur-fast $ease-out;
+  position: relative;
+
+  i { font-size: 0.95rem; position: absolute; transition: opacity $dur-fast $ease-out, transform $dur-fast $ease-out; }
+  .icon-sun { opacity: 0; transform: rotate(-90deg) scale(0.5); }
+  .icon-moon { opacity: 1; transform: rotate(0) scale(1); }
+
+  &:hover { border-color: var(--accent-teal); color: var(--accent-teal); }
+}
+
+[data-theme='light'] .theme-toggle {
+  .icon-sun { opacity: 1; transform: rotate(0) scale(1); }
+  .icon-moon { opacity: 0; transform: rotate(90deg) scale(0.5); }
+}
+
+.nav-toggle {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--border-strong);
+
+  @include respond(lg) { display: none; }
+
+  span {
+    display: block;
+    width: 18px;
+    height: 1.5px;
+    background: var(--text);
+    position: relative;
+    transition: transform $dur-fast $ease-out, background $dur-fast $ease-out;
+
+    &::before,
+    &::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      width: 18px;
+      height: 1.5px;
+      background: var(--text);
+      transition: transform $dur-fast $ease-out, opacity $dur-fast $ease-out, top $dur-fast $ease-out;
+    }
+    &::before { top: -6px; }
+    &::after { top: 6px; }
+  }
+
+  &.is-active span {
+    background: transparent;
+    &::before { top: 0; transform: rotate(45deg); }
+    &::after { top: 0; transform: rotate(-45deg); }
+  }
+}
+
+.mobile-menu {
+  position: fixed;
+  inset: 0;
+  z-index: $z-navbar - 1;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: $space-6;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-8px);
+  transition: opacity $dur-base $ease-out, transform $dur-base $ease-out, visibility $dur-base $ease-out;
+
+  &.is-open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  a {
+    font-family: $font-display;
+    font-size: $fs-xl;
+    color: var(--text);
+
+    &:hover { color: var(--accent-teal); }
+  }
+}

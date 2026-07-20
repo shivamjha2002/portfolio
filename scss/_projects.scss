@@ -1,0 +1,184 @@
+// ==========================================================================
+// PROJECTS
+// ==========================================================================
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $space-6;
+
+  @include respond(md) { grid-template-columns: repeat(2, 1fr); }
+}
+
+.project-card {
+  position: relative;
+  border-radius: $radius-lg;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  overflow: hidden;
+  transition: transform $dur-base $ease-out, border-color $dur-base $ease-out, box-shadow $dur-base $ease-out;
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    padding: 1px;
+    border-radius: inherit;
+    background: linear-gradient(135deg, var(--accent-teal), transparent 40%, var(--accent-violet));
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    opacity: 0;
+    transition: opacity $dur-base $ease-out;
+    pointer-events: none;
+  }
+
+  &:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-soft);
+  }
+  &:hover::before { opacity: 1; }
+}
+
+.project-visual {
+  aspect-ratio: 16 / 10;
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border);
+}
+
+.project-visual svg,
+.project-visual img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform $dur-slow $ease-out;
+}
+.project-card:hover .project-visual svg,
+.project-card:hover .project-visual img {
+  transform: scale(1.05);
+}
+
+.project-media-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface-2);
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    cursor: zoom-in;
+    transition: transform $dur-slow $ease-out, filter $dur-fast $ease-out;
+
+    &:hover {
+      transform: scale(1.04);
+      filter: brightness(1.08);
+    }
+  }
+}
+
+.project-index {
+  position: absolute;
+  top: $space-3;
+  left: $space-3;
+  font-family: $font-mono;
+  font-size: $fs-xs;
+  color: var(--text);
+  background: rgba(10, 14, 23, 0.55);
+  border: 1px solid rgba(255,255,255,0.12);
+  padding: 0.25rem 0.6rem;
+  border-radius: $radius-full;
+  backdrop-filter: blur(6px);
+}
+
+.project-body {
+  padding: $space-5;
+}
+
+.project-title {
+  font-family: $font-display;
+  font-size: $fs-lg;
+  margin-bottom: $space-2;
+}
+
+.project-desc {
+  color: var(--text-muted);
+  font-size: $fs-sm;
+  margin-bottom: $space-4;
+}
+
+.project-gallery {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $space-2;
+  margin-bottom: $space-4;
+
+  img {
+    width: 100%;
+    max-height: 220px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: $radius-sm;
+    border: 1px solid var(--border);
+    cursor: pointer;
+    transition: transform $dur-fast $ease-out, border-color $dur-fast $ease-out;
+
+    &:hover {
+      transform: scale(1.02);
+      border-color: var(--accent-teal);
+    }
+  }
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $space-2;
+  margin-bottom: $space-5;
+}
+
+.project-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $space-2;
+  margin-bottom: $space-5;
+
+  span {
+    font-size: 0.72rem;
+    color: var(--text-faint);
+    background: var(--surface-2);
+    border-radius: $radius-sm;
+    padding: 0.25rem 0.55rem;
+  }
+}
+
+.project-links {
+  display: flex;
+  gap: $space-3;
+  border-top: 1px solid var(--border);
+  padding-top: $space-4;
+}
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: $space-2;
+  font-size: $fs-sm;
+  font-weight: 600;
+  color: var(--text-muted);
+  transition: color $dur-fast $ease-out, gap $dur-fast $ease-out;
+
+  i { font-size: 0.85rem; }
+
+  &:hover {
+    color: var(--accent-teal);
+    gap: $space-3;
+  }
+}

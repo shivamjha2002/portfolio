@@ -1,0 +1,66 @@
+// ==========================================================================
+// DESIGN TOKENS
+// Palette: deep navy "dev console" base with teal / violet / amber signals.
+// Chosen to echo a code editor + data-dashboard aesthetic (Angular / .NET /
+// SQL / ML) rather than a generic portfolio template.
+// ==========================================================================
+
+// ---- Type scale ---------------------------------------------------------
+$font-display: 'Sora', 'Segoe UI', sans-serif;      // headings — geometric, techy
+$font-body:    'Inter', 'Segoe UI', sans-serif;      // paragraphs, UI copy
+$font-mono:    'JetBrains Mono', 'Courier New', monospace; // labels, tags, dates
+
+$fs-xs:   0.75rem;
+$fs-sm:   0.875rem;
+$fs-base: 1rem;
+$fs-md:   1.125rem;
+$fs-lg:   1.375rem;
+$fs-xl:   1.75rem;
+$fs-2xl:  2.25rem;
+$fs-3xl:  3rem;
+$fs-4xl:  4rem;
+
+// ---- Spacing --------------------------------------------------------------
+$space-1: 0.25rem;
+$space-2: 0.5rem;
+$space-3: 0.75rem;
+$space-4: 1rem;
+$space-5: 1.5rem;
+$space-6: 2rem;
+$space-7: 3rem;
+$space-8: 4rem;
+$space-9: 6rem;
+$space-10: 8rem;
+
+// ---- Layout ---------------------------------------------------------------
+$container-max: 1240px;
+$radius-sm: 8px;
+$radius-md: 14px;
+$radius-lg: 22px;
+$radius-full: 999px;
+
+// ---- Motion -----------------------------------------------------------
+$ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+$ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+$dur-fast: 0.2s;
+$dur-base: 0.4s;
+$dur-slow: 0.8s;
+
+// ---- Z-index scale --------------------------------------------------------
+$z-loader: 999;
+$z-navbar: 500;
+$z-cursor: 600;
+$z-modal: 700;
+
+// ---- Breakpoints ------------------------------------------------------
+$bp-sm: 480px;
+$bp-md: 768px;
+$bp-lg: 1024px;
+$bp-xl: 1280px;
+
+@mixin respond($bp) {
+  @if $bp == sm { @media (min-width: $bp-sm) { @content; } }
+  @if $bp == md { @media (min-width: $bp-md) { @content; } }
+  @if $bp == lg { @media (min-width: $bp-lg) { @content; } }
+  @if $bp == xl { @media (min-width: $bp-xl) { @content; } }
+}

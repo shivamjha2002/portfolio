@@ -1,0 +1,18 @@
+// ==========================================================================
+// SHIVAM KUMAR JHA — PORTFOLIO
+// Main stylesheet entry point. Imports design tokens then each section
+// partial in document order. Compile with: sass scss/style.scss css/style.css
+// ==========================================================================
+
+@import 'variables';
+@import 'base';
+@import 'chrome';
+@import 'navbar';
+@import 'hero';
+@import 'about';
+@import 'skills';
+@import 'experience';
+@import 'projects';
+@import 'certs-achievements';
+@import 'contact-footer';
+@import 'animations-responsive';

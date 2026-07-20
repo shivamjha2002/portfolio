@@ -1,0 +1,107 @@
+// ==========================================================================
+// CERTIFICATIONS
+// ==========================================================================
+
+.certs-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $space-4;
+
+  @include respond(sm) { grid-template-columns: repeat(2, 1fr); }
+  @include respond(lg) { grid-template-columns: repeat(3, 1fr); }
+}
+
+.cert-card {
+  display: flex;
+  align-items: flex-start;
+  gap: $space-4;
+  padding: $space-5;
+  border-radius: $radius-md;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  transition: transform $dur-fast $ease-out, border-color $dur-fast $ease-out;
+
+  &:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent-amber);
+  }
+}
+
+.cert-icon {
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  border-radius: $radius-sm;
+  display: grid;
+  place-items: center;
+  background: rgba(255, 163, 92, 0.12);
+  color: var(--accent-amber);
+  font-size: 1.15rem;
+}
+
+.cert-icon-logo {
+  object-fit: contain;
+  background: #fff;
+  padding: 6px;
+}
+
+.cert-name {
+  font-family: $font-display;
+  font-size: $fs-base;
+  margin-bottom: $space-1;
+}
+
+.cert-issuer {
+  font-size: $fs-xs;
+  font-family: $font-mono;
+  color: var(--text-faint);
+}
+
+// ==========================================================================
+// ACHIEVEMENTS — animated counters
+// ==========================================================================
+
+.achievements {
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: $space-6;
+  text-align: center;
+
+  @include respond(md) { grid-template-columns: repeat(4, 1fr); }
+}
+
+.achievement {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: $space-2;
+}
+
+.achievement-icon {
+  font-size: 1.4rem;
+  color: var(--accent-teal);
+  margin-bottom: $space-1;
+}
+
+.achievement-num {
+  font-family: $font-mono;
+  font-size: $fs-3xl;
+  font-weight: 700;
+  color: var(--text);
+
+  .plus { color: var(--accent-violet); }
+}
+
+.achievement-label {
+  font-size: $fs-sm;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-size: 0.75rem;
+}

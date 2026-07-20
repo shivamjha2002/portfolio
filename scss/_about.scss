@@ -1,0 +1,208 @@
+// ==========================================================================
+// ABOUT
+// ==========================================================================
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $space-7;
+
+  @include respond(lg) {
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: $space-8;
+  }
+}
+
+.about-photo-wrap {
+  position: relative;
+  max-width: 360px;
+  margin-inline: auto;
+
+  @include respond(lg) { margin-inline: 0; }
+}
+
+.about-photo-card {
+  position: relative;
+  border-radius: $radius-lg;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+  border: 1px solid var(--border);
+  background: linear-gradient(160deg, var(--surface-2), var(--surface));
+}
+
+.about-photo-frame {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.about-photo-tag {
+  position: absolute;
+  bottom: $space-4;
+  left: $space-4;
+  right: $space-4;
+  padding: $space-3;
+  border-radius: $radius-md;
+  font-family: $font-mono;
+  font-size: $fs-xs;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  gap: $space-2;
+
+  .status-dot {
+    width: 7px; height: 7px; border-radius: 50%;
+    background: var(--accent-teal);
+    animation: pulseDot 2s infinite;
+  }
+}
+
+.about-bio-card {
+  margin-top: $space-5;
+  padding: $space-5;
+  display: flex;
+  flex-direction: column;
+  gap: $space-3;
+}
+
+.about-bio-greet {
+  font-family: $font-display;
+  font-size: $fs-md;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.about-bio-text {
+  font-size: $fs-sm;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+.about-bio-interests {
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding-block: $space-3;
+
+  .about-bio-interests-label {
+    display: block;
+    font-family: $font-mono;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--accent-teal);
+    margin-bottom: $space-2;
+  }
+
+  ul {
+    display: flex;
+    flex-direction: column;
+    gap: $space-2;
+  }
+
+  li {
+    display: flex;
+    align-items: flex-start;
+    gap: $space-2;
+    font-size: $fs-sm;
+    color: var(--text-muted);
+
+    i {
+      color: var(--accent-teal);
+      font-size: 0.7rem;
+      margin-top: 6px;
+    }
+  }
+}
+
+.about-orbit {
+  position: absolute;
+  top: -22px;
+  right: -22px;
+  width: 92px;
+  height: 92px;
+  border-radius: 50%;
+  border: 1px dashed var(--border-strong);
+  display: grid;
+  place-items: center;
+  animation: spin 16s linear infinite;
+
+  i {
+    color: var(--accent-amber);
+    font-size: 1.4rem;
+  }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.about-body {
+  display: flex;
+  flex-direction: column;
+  gap: $space-5;
+}
+
+.about-lede {
+  font-size: $fs-lg;
+  font-family: $font-display;
+  font-weight: 500;
+  color: var(--text);
+  line-height: 1.4;
+}
+
+.about-text {
+  color: var(--text-muted);
+  font-size: $fs-base;
+  max-width: 62ch;
+}
+
+.about-highlights {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: $space-3;
+  margin-top: $space-2;
+
+  @include respond(sm) { grid-template-columns: repeat(3, 1fr); }
+}
+
+.about-highlight {
+  display: flex;
+  align-items: center;
+  gap: $space-2;
+  padding: $space-3;
+  border-radius: $radius-sm;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-size: $fs-sm;
+  color: var(--text-muted);
+  transition: border-color $dur-fast $ease-out, transform $dur-fast $ease-out;
+
+  i { color: var(--accent-teal); font-size: 0.9rem; }
+
+  &:hover {
+    border-color: var(--accent-teal);
+    transform: translateY(-2px);
+  }
+}
+
+.about-info-list {
+  display: grid;
+  gap: $space-2;
+  margin-top: $space-2;
+  font-family: $font-mono;
+  font-size: $fs-sm;
+
+  li {
+    display: flex;
+    gap: $space-2;
+    color: var(--text-muted);
+
+    strong {
+      color: var(--text);
+      min-width: 92px;
+      font-weight: 600;
+    }
+  }
+}

@@ -1,0 +1,157 @@
+// ==========================================================================
+// EXPERIENCE — vertical timeline styled like a commit log
+// ==========================================================================
+
+.timeline {
+  position: relative;
+  max-width: 780px;
+  margin-inline: auto;
+  padding-left: $space-6;
+
+  &::before {
+    content: '';
+    position: absolute;
+    left: 9px;
+    top: 6px;
+    bottom: 6px;
+    width: 1px;
+    background: linear-gradient(var(--accent-teal), var(--border) 60%, transparent);
+  }
+}
+
+.timeline-item {
+  position: relative;
+  padding-bottom: $space-8;
+
+  &:last-child { padding-bottom: 0; }
+}
+
+.timeline-node {
+  position: absolute;
+  left: -$space-6;
+  top: 4px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--surface);
+  border: 2px solid var(--accent-teal);
+  display: grid;
+  place-items: center;
+
+  i { font-size: 0.6rem; color: var(--accent-teal); }
+}
+
+.timeline-card {
+  padding: $space-5;
+  border-radius: $radius-md;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  transition: border-color $dur-fast $ease-out, transform $dur-fast $ease-out;
+
+  &:hover {
+    border-color: var(--accent-teal);
+    transform: translateX(4px);
+  }
+}
+
+.timeline-card-head {
+  display: flex;
+  align-items: flex-start;
+  gap: $space-4;
+  margin-bottom: $space-4;
+}
+
+.timeline-logo {
+  width: 44px;
+  height: 44px;
+  border-radius: $radius-sm;
+  object-fit: contain;
+  background: #fff;
+  padding: 4px;
+  border: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.timeline-logo-sm {
+  width: 32px;
+  height: 32px;
+}
+
+.timeline-logo-icon {
+  display: grid;
+  place-items: center;
+  background: var(--surface-2);
+  color: var(--accent-violet);
+  font-size: 1rem;
+  padding: 0;
+}
+
+.timeline-date {
+  font-family: $font-mono;
+  font-size: $fs-xs;
+  color: var(--accent-amber);
+  margin-bottom: $space-2;
+  display: block;
+}
+
+.volunteer-list {
+  display: flex;
+  flex-direction: column;
+  gap: $space-3;
+  margin-top: $space-4;
+
+  li {
+    display: flex;
+    align-items: center;
+    gap: $space-3;
+    font-size: $fs-sm;
+    color: var(--text-muted);
+
+    strong { color: var(--text); }
+
+    span {
+      display: block;
+      font-family: $font-mono;
+      font-size: 0.72rem;
+      color: var(--text-faint);
+      margin-top: 2px;
+    }
+  }
+}
+
+.timeline-role {
+  font-family: $font-display;
+  font-size: $fs-md;
+  margin-bottom: $space-1;
+}
+
+.timeline-org {
+  font-size: $fs-sm;
+  color: var(--text-muted);
+  margin-bottom: $space-4;
+
+  a { color: var(--accent-violet); }
+}
+
+.timeline-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: $space-2;
+  margin-bottom: $space-4;
+
+  li {
+    font-size: $fs-sm;
+    color: var(--text-muted);
+    display: flex;
+    align-items: flex-start;
+    gap: $space-2;
+
+    i { color: var(--accent-teal); font-size: 0.7rem; margin-top: 6px; }
+  }
+}
+
+.timeline-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $space-2;
+}
